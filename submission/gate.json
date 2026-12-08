@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+  "max_mean_kld": 0.10,
+  "min_same_top_pct": 85,
+  "max_vi_drop_pts": 7,
+  "why": "Không chấp nhận bản quant làm lệch phân phối xác suất KLD trung bình quá 0.10, tỉ lệ trùng top-1 dưới 85%, hoặc tụt quá 7 điểm % (2/30 câu) trên tập tác vụ vận hành tiếng Việt so với bản tham chiếu."
 }
